@@ -155,7 +155,7 @@ export default function AuthPage({ mode = "login" }) {
             </button>
           </form>
 
-          <div style={{ marginTop: 22, paddingTop: 18, borderTop: "1px solid var(--border)" }}>
+          {/* <div style={{ marginTop: 22, paddingTop: 18, borderTop: "1px solid var(--border)" }}>
             <div className="label">Quick-fill seeded demo accounts</div>
             <div className="demo-grid">
               {DEMO_ACCOUNTS.map((acct) => (
@@ -172,7 +172,7 @@ export default function AuthPage({ mode = "login" }) {
                 </button>
               ))}
             </div>
-          </div>
+          </div> */}
         </div>
       </main>
     </div>
